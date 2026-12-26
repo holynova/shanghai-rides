@@ -4,7 +4,7 @@
 
 Four short Blender films explore three roller coasters and a river rapids ride at Shanghai Disneyland. See how the track sits inside the scenery, watch a mechanism separate into its components, then follow the route from a passenger’s seat.
 
-**Watch online** · Deployment pending verification.
+[**Watch the films**](https://shanghai-rides.xiaosang.cc/)
 
 ![Film selector showing the illuminated track and four ride previews](assets/screenshot.png)
 
@@ -12,14 +12,18 @@ Four short Blender films explore three roller coasters and a river rapids ride a
 
 | Film | Duration | Look for |
 | --- | --- | --- |
-| [01 · TRON Lightcycle Power Run](site/media/ride-1.mp4) | 1m 26s | The transition between the outdoor canopy and the indoor course |
-| [02 · Seven Dwarfs Mine Train](site/media/ride-2.mp4) | 1m 38s | Two lifts and the suspended mine cart |
-| [03 · Rex’s Racer](site/media/ride-3.mp4) | 1m 01s | Repeated passes across the bottom of a U-shaped track |
-| [04 · Roaring Rapids](site/media/ride-4.mp4) | 1m 39s | The raft conveyor, flume, waterfall and cave |
+| [01 · TRON Lightcycle Power Run](https://shanghai-rides.xiaosang.cc/?ride=1) | 1m 26s | The transition between the outdoor canopy and the indoor course |
+| [02 · Seven Dwarfs Mine Train](https://shanghai-rides.xiaosang.cc/?ride=2) | 1m 38s | Two lifts and the suspended mine cart |
+| [03 · Rex’s Racer](https://shanghai-rides.xiaosang.cc/?ride=3) | 1m 01s | Repeated passes across the bottom of a U-shaped track |
+| [04 · Roaring Rapids](https://shanghai-rides.xiaosang.cc/?ride=4) | 1m 39s | The raft conveyor, flume, waterfall and cave |
 
 Each film starts with an overview. At 6 seconds the scenery comes away. At 18 seconds the assembly separates, followed by a vehicle close-up at 24 seconds. Choose **第一视角** to start at 29 seconds. The final five seconds summarize the ride. The films have Chinese labels and synthesized stereo effects, with no voice-over or music.
 
 The player uses full-length 720p files. Use the numbered [release assets](https://github.com/holynova/shanghai-rides/releases) for higher resolutions and editable Blender files. Match the numeric prefix to the table above.
+
+### Watch on a phone
+
+[<img src="assets/qr.png" alt="QR code for the screening room" width="144">](https://shanghai-rides.xiaosang.cc/)
 
 ## Explore the reconstruction
 

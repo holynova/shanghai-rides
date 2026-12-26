@@ -4,7 +4,7 @@
 
 过山车冲出门洞后，轨道怎样绕回室内？矿车经过弯道时，车厢靠什么摆动？四部 Blender 短片先展示完整场景，再移开布景、拆开机械部件，最后把镜头放到乘客眼前，沿线路走一遍。
 
-**在线放映** · 正式地址待验证。
+[**进入轨迹放映室**](https://shanghai-rides.xiaosang.cc/)
 
 ![轨迹放映室的创极速光轮封面和四部影片选集](assets/screenshot.png)
 
@@ -12,14 +12,18 @@
 
 | 影片 | 片长 | 观察重点 |
 | --- | --- | --- |
-| [01 · 创极速光轮](site/media/ride-1.mp4) | 1 分 26 秒 | 膜顶下的室外爬升和室内多层轨道如何衔接 |
-| [02 · 七个小矮人矿山车](site/media/ride-2.mp4) | 1 分 38 秒 | 两次链条提升与悬挂式车斗 |
-| [03 · 抱抱龙冲天赛车](site/media/ride-3.mp4) | 1 分 01 秒 | 赛车如何反复经过 U 形轨道的谷底 |
-| [04 · 雷鸣山漂流](site/media/ride-4.mp4) | 1 分 39 秒 | 输送带、河槽、瀑布与洞内水道 |
+| [01 · 创极速光轮](https://shanghai-rides.xiaosang.cc/?ride=1) | 1 分 26 秒 | 膜顶下的室外爬升和室内多层轨道如何衔接 |
+| [02 · 七个小矮人矿山车](https://shanghai-rides.xiaosang.cc/?ride=2) | 1 分 38 秒 | 两次链条提升与悬挂式车斗 |
+| [03 · 抱抱龙冲天赛车](https://shanghai-rides.xiaosang.cc/?ride=3) | 1 分 01 秒 | 赛车如何反复经过 U 形轨道的谷底 |
+| [04 · 雷鸣山漂流](https://shanghai-rides.xiaosang.cc/?ride=4) | 1 分 39 秒 | 输送带、河槽、瀑布与洞内水道 |
 
 片头是全景。第 6 秒移开布景，第 18 秒展示部件分解，第 24 秒切到载具特写。选择 **第一视角** 可以直接跳到第 29 秒开始乘坐。最后 5 秒回顾项目数据。影片只有中文标注和模拟现场的立体声音效，无旁白、无配乐。
 
 网页播放完整的 720p 影片。需要高清版本或可编辑的 Blender 工程时，打开 [Releases](https://github.com/holynova/shanghai-rides/releases)，按表中的编号选择对应文件。
+
+### 手机观看
+
+[<img src="assets/qr.png" alt="扫码观看四部影片" width="144">](https://shanghai-rides.xiaosang.cc/)
 
 ## 查看模型与线路
 

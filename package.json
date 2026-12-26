@@ -1,7 +1,7 @@
 {
   "name": "shanghai-rides",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Four Blender ride films with passenger views and exploded assemblies at Shanghai Disneyland.",
   "scripts": {
     "build": "node scripts/build.mjs",

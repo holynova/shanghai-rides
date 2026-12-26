@@ -18,3 +18,10 @@ const page=(await readFile('site/index.html','utf8')).replaceAll('__VERSION__',v
 assert.equal(page.split('cloud.umami.is/script.js').length,2)
 await writeFile('dist/index.html',page)
 console.log('shanghai-rides',version,'ready')
+
+const sizes={}
+for (let i=1;i<=4;i++) {
+ const url='/media/ride-'+i+'.mp4'
+ sizes[url]=(await stat('dist'+url)).size
+}
+await writeFile('media-lengths.json',JSON.stringify(sizes,null,2)+'\n')

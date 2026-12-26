@@ -1,0 +1,12 @@
+{
+  "name": "shanghai-rides",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Four Blender ride films with passenger views and exploded assemblies at Shanghai Disneyland.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "preview": "npx --yes wrangler@4.177.0 deploy --dry-run",
+    "deploy": "npx --yes wrangler@4.177.0 deploy"
+  }
+}

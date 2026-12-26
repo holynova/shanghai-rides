@@ -1,0 +1,11 @@
+/dist/
+/.wrangler/
+/node_modules/
+*.log
+**/__pycache__/
+**/.env*
+/production/work/
+/production/models/
+/production/films/
+/production/assets/
+*.blend1

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>轨迹放映室 · 上海迪士尼乐园</title>
+<meta name="description" content="从轨道俯视到乘客视角，观看上海迪士尼乐园三座过山车与雷鸣山漂流的四部 Blender 三维短片。">
+<meta name="theme-color" content="#060b12"><link rel="canonical" href="https://shanghai-rides.xiaosang.cc/">
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+<meta property="og:title" content="轨迹放映室 · 上海迪士尼乐园"><meta property="og:type" content="website">
+<meta property="og:description" content="四部三维短片，从结构拆解到第一视角。"><meta property="og:image" content="https://shanghai-rides.xiaosang.cc/images/share.jpg">
+<meta property="og:url" content="https://shanghai-rides.xiaosang.cc/"><meta name="twitter:card" content="summary_large_image">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e01c9f78-4607-4e60-b01c-77c8190b12b4" data-domains="shanghai-rides.xiaosang.cc"></script>
+<script type="module" src="/app.js"></script>
+</head><body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4Q6 1 9 3L21 10Q24 12 21 14L9 21Q6 23 6 20Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="view" viewBox="0 0 24 24"><path d="M3 9V6q0-2 2-2h4m6 0h4q2 0 2 2v3m0 6v3q0 2-2 2h-4M9 20H5q-2 0-2-2v-3"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M5 11H3.5v8A2 2 0 0 0 5.5 21h13a2 2 0 0 0 2-2v-8H19"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.8-.26.8-.57v-2.15c-3.24.7-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.11-.76.41-1.27.74-1.56-2.59-.29-5.32-1.3-5.32-5.77 0-1.28.46-2.32 1.2-3.14-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11 11 0 0 1 5.83 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.61.24 2.8.12 3.1a4.54 4.54 0 0 1 1.2 3.14c0 4.49-2.73 5.47-5.34 5.76.42.36.8 1.07.8 2.16v3.18c0 .31.22.68.81.57A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m7 11 5 5 5-5M12 3v13M4 16v4h16v-4"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="/" aria-label="轨迹放映室首页"><img src="icon.svg" width="42" height="42" alt="">轨迹放映室</a>
+ <span class="park">上海迪士尼乐园</span>
+ <nav><button id="about"><svg><use href="#info"/></svg><span>项目资料</span></button>
+ <button id="shareBtn"><svg><use href="#share"/></svg><span>分享</span></button>
+ <a class="git" href="https://github.com/holynova/shanghai-rides" target="_blank" rel="noopener"><svg><use href="#code"/></svg><span>GitHub</span></a></nav>
+</header>
+<main>
+<section class="hero" aria-label="当前影片">
+ <div class="scene"><img id="cover" fetchpriority="high" src="images/scene-1.webp" alt=""></div>
+ <div class="description">
+ <div class="chapter"><b id="episode">01</b><i></i><span id="area">明日世界</span></div>
+ <h1 id="name">创极速光轮</h1>
+ <div id="specs"></div>
+ <div class="actions"><button class="primary" id="start"><svg><use href="#play"/></svg>播放全片</button><button id="pov"><svg><use href="#view"/></svg>第一视角</button><button id="download" aria-label="下载影片和模型" title="下载影片和模型"><svg><use href="#down"/></svg></button></div>
+ </div>
+ <div class="switch"><button aria-label="上一部" id="prev"><svg><use href="#arrow"/></svg></button><button aria-label="下一部" id="next"><svg><use href="#arrow"/></svg></button></div>
+</section>
+<section class="library"><div class="library-head"><h2>全部影片</h2><span>04</span><div class="rule"></div><small>结构拆解 <em>·</em> 模拟乘坐</small></div><div id="films"></div></section>
+</main>
+<footer><span>基于公开资料的非官方三维重建</span><span>Blender <em>/</em> v__VERSION__</span></footer>
+<dialog id="player"><div class="bar"><h2 id="watchTitle"></h2><button class="dismiss" aria-label="关闭播放器"><svg><use href="#close"/></svg></button></div>
+<video id="film" controls playsinline preload="none" aria-label="短片"></video>
+<div id="error" hidden>播放未成功，可重试或<a href="https://github.com/holynova/shanghai-rides/releases" target="_blank" rel="noopener">下载原片</a>。</div>
+<div id="chapters"></div></dialog>
+<dialog id="panel"><div class="bar"><h2 id="panelTitle"></h2><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div><div class="content"></div></dialog>
+<noscript>请启用 JavaScript 观看影片，或通过 GitHub 下载。</noscript>
+</body></html>

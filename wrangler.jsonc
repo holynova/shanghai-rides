@@ -1,0 +1,7 @@
+{
+  "name": "shanghai-rides",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": false,
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "shanghai-rides.xiaosang.cc", "custom_domain": true }]
+}
